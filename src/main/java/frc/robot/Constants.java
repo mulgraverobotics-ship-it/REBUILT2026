@@ -11,11 +11,19 @@ import com.studica.frc.AHRS.NavXComType;
 // import edu.wpi.first.math.geometry.Translation3d;
 
 public final class Constants {
-    // 🔹 Drive system constants
+    // Drive system constants
     public static final class DriveConstants {
 
         //swerve brake coast config
         public static final int BrakeMode = 0;
+
+        //speed multiplier
+        public static final double SpeedMulti = 1;
+
+        //ramp rate
+        public static final double dirRampVal = 8.0;
+        public static final double magRampVal = 6.7;
+        public static final double rotRampVal = 2.0;
 
         public static final double kMaxSpeedMetersPerSecond = 4.8;
         public static final double kMaxAngularSpeed = 2 * Math.PI;
@@ -49,7 +57,7 @@ public final class Constants {
         
     }
 
-    // 🔹 Swerve module constants
+    // Swerve module constants
     public static final class ModuleConstants {
         public static final int kDrivingMotorPinionTeeth = 14;
         public static final double kDrivingMotorFreeSpeedRps = NeoMotorConstants.kFreeSpeedRpm / 60;
@@ -61,14 +69,14 @@ public final class Constants {
                 / kDrivingMotorReduction;
     }
 
-    // 🔹 Operator input constants
+    // Operator input constants
     public static final class OIConstants {
         public static final int kDriverControllerPort = 0;
         public static final int kSecondaryControllerPort = 1;
-        public static final double kDriveDeadband = 0.15;
+        public static final double kDriveDeadband = 0.2;
     }
 
-    // 🔹 Autonomous settings
+    // Autonomous settings
     public static final class AutoConstants {
         public static final double kMaxSpeedMetersPerSecond = 3;
         public static final double kMaxAccelerationMetersPerSecondSquared = 3;
@@ -83,12 +91,12 @@ public final class Constants {
                 kMaxAngularSpeedRadiansPerSecond, kMaxAngularSpeedRadiansPerSecondSquared);
     }
 
-    // 🔹 Motor constants for NEO motors
+    // Motor constants for NEO motors
     public static final class NeoMotorConstants {
         public static final double kFreeSpeedRpm = 5676;
     }
 
-    // 🔹 Controller button mappings
+    // Controller button mappings
     public static final class ButtonConstants {
         public static final int xboxA = 1;
         public static final int xboxB = 2;
@@ -101,30 +109,5 @@ public final class Constants {
         public static final int xboxLINES = 8;
         public static final int xboxLeftJoystickDown = 9;
         public static final int xboxRightJoystickDown = 10;
-    }
-
-    // 🔹 Drivebase constants
-    public static final class DrivebaseConstants {
-        public static final double WHEEL_LOCK_TIME = 10; // seconds
-    }
-
-    // 🔹 Robot physical properties
-    public static final class RobotPhysicalConstants {
-        public static final double ROBOT_MASS = (148 - 20.3) * 0.453592; // 32 lbs converted to kg
-        public static final double ROBOT_HEIGHT_METERS = Units.inchesToMeters(8); // Chassis height if needed
-        public static final double LOOP_TIME = 0.13; // 20ms + 110ms Spark MAX velocity lag
-        public static final double MAX_SPEED = (4.4 * 0.5); // Max limit speed is halved
-    }
-
-    // 🔹 Operator control constants
-    public static final class OperatorConstants {
-        public static final double DEADBAND = 0.1;
-        public static final double LEFT_Y_DEADBAND = 0.1;
-        public static final double RIGHT_X_DEADBAND = 0.1;
-        public static final double TURN_CONSTANT = 6;
-    }
-
-    public static final class HangConstants {
-        public static final int HangMotorID = 10;
     }
 }
