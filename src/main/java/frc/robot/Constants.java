@@ -17,7 +17,7 @@ public final class Constants {
         //swerve brake coast config
         public static final int BrakeMode = 0;
 
-        //speed multiplier
+        //speed  multiplier
         public static final double SpeedMulti = 1;
 
         //ramp rate
