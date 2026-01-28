@@ -20,7 +20,7 @@ public final class Constants {
         //speed  multiplier
         public static final double SpeedMulti = 1;
 
-        //ramp rate
+        //ramp rate     
         public static final double dirRampVal = 8.0;
         public static final double magRampVal = 6.7;
         public static final double rotRampVal = 2.0;
